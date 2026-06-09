@@ -38,17 +38,17 @@ const translations = {
     // Projects Section
     projectsTitle: "My Projects",
     quickMailDesc:
-      "A unified communications app that combines instant messaging, voice and video calls, and email into a single, unified interface. Designed to provide a seamless user experience across different platforms.",
+      "A unified communications app combining instant messaging, voice/video calls, and email into one seamless interface, designed for a smooth experience across platforms.",
     wasataDesc:
       "An integrated real estate platform that facilitates buying, selling, and renting, with electronic contract documentation and specialized real estate consultations (with a control panel for property management).",
     tamkeenDesc:
-      "An online platform for a specialized consulting firm that provides integrated solutions in governance, strategic planning, operational process development, and impact measurement for organizations across various sectors.",
+      "An online platform for a consulting firm providing integrated solutions in governance, strategic planning, process development, and impact measurement across sectors.",
     portfolioDesc:
-      "An interactive portfolio website with animations and responsive design to showcase work.",
+      "An interactive portfolio showcasing skills and projects, featuring modern responsive design, multi-language support, and fluid animations.",
     bookstoreDesc:
-      "An e-commerce platform for selling books, including a shopping cart, a login/checkout system, and payment completion.",
+      "An e-commerce platform for books and manga, featuring a shopping cart, user account management, and an integrated electronic payment system.",
     iphoneDesc:
-      "An interactive product display interface allows visitors to browse the different colors and specifications of the device.",
+      "An interactive product display interface allowing users to explore iPhone specifications and colors through an engaging and visually aesthetic experience.",
 
     // Contact Section
     contactTitle: "Get In Touch",
@@ -86,16 +86,17 @@ const translations = {
     // Projects Section
     projectsTitle: "مشاريعي",
     quickMailDesc:
-      "تطبيق اتصالات موحد يجمع بين المراسلة الفورية، المكالمات الصوتية والمرئية، والبريد الإلكتروني في واجهة واحدة موحدة. مصمم لتوفير تجربة مستخدم سلسة عبر المنصات المختلفة.",
+      "تطبيق اتصالات موحد يجمع بين المراسلة الفورية، المكالمات الصوتية والمرئية، والبريد الإلكتروني في واجهة واحدة موحدة، مصمم لتوفير تجربة مستخدم سلسة عبر المنصات.",
     wasataDesc:
       "منصة عقارية متكاملة تسهل عمليات البيع والشراء والتأجير، مع توثيق العقود إلكترونياً واستشارات عقارية (مع لوحة تحكم لإدارة العقارات).",
     tamkeenDesc:
-      "منصة إلكترونية لشركة استشارات متخصصة تقدم حلولاً متكاملة في الحوكمة، التخطيط الاستراتيجي، تطوير العمليات التشغيلية، وقياس الأثر للمنظمات عبر مختلف القطاعات.",
-    portfolioDesc: "موقع بورتفوليو تفاعلي به حركات وتصميم متجاوب لعرض الأعمال.",
+      "منصة إلكترونية لشركة استشارات متخصصة تقدم حلولاً متكاملة في الحوكمة، التخطيط الاستراتيجي، تطوير العمليات، وقياس الأثر للمنظمات عبر مختلف القطاعات.",
+    portfolioDesc:
+      "موقع تعريفي (بورتفوليو) تفاعلي يعرض المهارات والأعمال، يتميز بتصميم عصري ومتجاوب مع دعم للغات المتعددة وحركات برمجية انسيابية.",
     bookstoreDesc:
-      "منصة تجارة إلكترونية لبيع الكتب، تتضمن عربة تسوق، نظام تسجيل دخول/دفع، وإكمال الدفع.",
+      "منصة تجارة إلكترونية لبيع الكتب والمانجا، تتضمن نظام سلة تسوق، إدارة حسابات المستخدمين، ونظاماً متكاملاً لإتمام عمليات الدفع الإلكتروني.",
     iphoneDesc:
-      "واجهة عرض منتج تفاعلية تسمح للزوار بتصفح الألوان والمواصفات المختلفة للجهاز.",
+      "واجهة عرض منتج تفاعلية تتيح للمستخدمين استكشاف مواصفات وألوان أجهزة الآيفون بشكل جذاب، مع التركيز على تجربة المستخدم والجمالية البصرية.",
 
     // Contact Section
     contactTitle: "تواصل معي",
